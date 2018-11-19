@@ -24,4 +24,23 @@ Constrained Networks has following characteristics
 
 Low-Power and Lossy Network (LLN) is a constrained network composed of embedded devices with limited power memory and processing resources. It is either connected using IEEE 802.15.4 which defines the operation of low-rate wireless personal area (LR-WPANs), or low Power Wi-Fi or Bluetooth Low Energy (BLE). It exhibits considerable loss on physical layer, significant variability for delivery and short-term unreliability but consist medium level of stability.
 
+Based on power, Constrained devices are of two types:
+1.	**Power Affluent nodes**: It uses regular recharged power sources
+2.	**Power constrained Nodes**: It uses batteries primarily, or harvested energy like solar and wind.
+
+Sustainable Power(Ps) is average power available for devices when functioning and Total Energy(Et) is total electrical energy available before the energy sources is exhausted.
+
+According to limitation of energy provide there are 4 types of devices
+1.	**E9 (No limitation)**: No energy limitation throughout life of device
+2.	**E2 (Lifetime Energy Limited)**: Total energy available in usable lifetime and Devices are discarded after exhaustion of battery energy
+3.	**E1 (Period Energy-Limited)**: Energy limited for certain period like solar powered devices with limited energy in night, rechargeable battery powered
+4.	**E0 (Event energy limited)**: Energy limited for specific event like energy harvesting light switch
+
+Based on Power Management Constrained Devices are of three types:
+1.	**Always-On(P9)**-Generally they are power friendly hardware always on and Connected to Network. Cooling might be required for these devices.
+2.	**Normally-Off(P0)**- Generally these devices are switched off for longer period and reconnects to network when it wakes up. Minimum effort to connect the devices to network is needed.
+3.	**Low Power(P1)**-Such devices need to communicate relatively frequently. Hence there is requirement for minimizing of energy for waking up and for communication frequency.
+
+
+
 
