@@ -1,0 +1,1 @@
+![Client Request Activity diagram](https://ibb.co/igSWjq)
