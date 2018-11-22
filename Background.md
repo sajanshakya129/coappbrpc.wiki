@@ -24,6 +24,15 @@ Constrained Networks has following characteristics
 
 Low-Power and Lossy Network (LLN) is a constrained network composed of embedded devices with limited power memory and processing resources. It is either connected using IEEE 802.15.4 which defines the operation of low-rate wireless personal area (LR-WPANs), or low Power Wi-Fi or Bluetooth Low Energy (BLE). It exhibits considerable loss on physical layer, significant variability for delivery and short-term unreliability but consist medium level of stability.
 
+Based on Random Access Memory (RAM) and Flash memory. Constrained devices can be divided into three types:
+
+1. Class 0 : RAM < 10 KB, FLASH < 100 KB, sensors like devices, May not be capable to communicate directly to internet,Uses larger devices like proxy servers, gateways to communicate to internet, pre-configured with small data set, Less secure and cannot be managed comprehensively
+
+2. Class 1: RAM ~10KB, FLASH ~100KB, Cannot use HTTP, TLS, XML but Can use COAP over UDP
+
+3. Class 2: RAM ~50KB, FLASH ~250KB, Less constrained and supports most protocols used by notebooks and servers
+ 
+
 Based on power, Constrained devices are of two types:
 1.	**Power Affluent nodes**: It uses regular recharged power sources
 2.	**Power constrained Nodes**: It uses batteries primarily, or harvested energy like solar and wind.
