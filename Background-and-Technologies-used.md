@@ -51,5 +51,56 @@ Based on Power Management Constrained Devices are of three types:
 3.	**Low Power(P1)**-Such devices need to communicate relatively frequently. Hence there is requirement for minimizing of energy for waking up and for communication frequency.
 
 
+## Remote Procedure Call (RPC)
+
+RPC stands for Remote Procedure Call. Generally used in distributed computing system, it is a program that can execute subroutine(functions) in different address space of computer that might be in a shared network. The execution of remote procedures takes places with abstrac-tion as if the remote calls were made local.  Generally remote calls can be distinguished as it will be slower than that of local calls.
+
+RPC is a form of Inter-process communication where different processes can have different ad-dress spaces. If physical address is same for both client and server, they will have different ad-dress spaces for different process.
+
+### Basic Mechanism of RPC
+
+Taking ONC RPC as reference, RPC is implementation of client server model. The operations are usually synchronous which means requests for program should wait till response from the remote are returned. 
+Basically, a program which calls a subroutine is called Caller. 
+A subroutine or procedure which is called by caller is called Callee.
+Client is a program which requests a connection to and receives response from a server.
+Where as Server accepts connection from and provide various services to clients.
+ 
+
+![RPC general](http://i67.tinypic.com/33c4sbk.jpg)
+
+ Caller must prepare any input parameters to be passed to the Server and somehow pass its data to the remote host which will execute the RPC. Transport protocols like TCP and UDP is used to transport them between client and server. In local procedure calls, the target address is simply a machine address on the local processor but with RPC, the target procedure has a machine address combined with a network address. The Server receives and operates on any input parameters and passes the result back to the caller. Caller program receives the RPC result and continues execution displaying results.
+
+## Protocol Buffers as Interface Definition language
+For this project, Google's protocol Buffers is used as Interface Definition Language(IDL) for following reasons:
+In case of internal services, structured formats like Google’s Protocol buffer is considered as efficient than human-readable JSON.
+* Protocol buffers is binary encoding format that allows to specify a schema for data using a specific language.
+* Schemas are good for consistency, although crafting a data model should be done care-fully,
+* Strict prototyping: it guarantees type safety & prevents syntax error by checking sche-ma-violations.
+* Backward Compatibility
+* Easy language operability: auto generates getters and setters for the fields
+* Extensibility and validations
+* Less Boiler Code
+* Provisions for Service Generations and in build support for RPC 
+
+But there are some drawbacks of Protocol buffers too like
+
+* Native format protocol buffers are not human readable
+* Not good for storing purposes like saving a text document or database dump
+* There is no provision for random access reads.
+* It generates dedicated parsing and serialization code for every message type and this code tends to be enormous.
+
+# Why UDP over TCP?
+
+UDP transport is connectionless and is better than TCP if the application using it has following characteristics.
+* If the procedure calls are idempotent i.e. the same procedure can be executed multiple times without any changes or effect like reading a block of data is idempotent where are creating a file is not.
+* If the  size of arguments and results is smaller than UDP packet sizes of 8K bytes
+* If the server is required to handle numerous clients as many as several hundreds be-cause UDP doesn’t retain any information of client state. Whereas TCP holds state in-formation of each open client connection and limits its available resources.
+
+      TCP transport is connection-oriented and is better than UDP if the application using it has following characteristics.
+* Application needs a reliable underlying transport
+* If the procedures are non-idempotent.
+* If the sizes of arguments or results exceeds 8K bytes.
+
+## CoAP used as UDP protocol
 
 
