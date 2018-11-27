@@ -1,5 +1,11 @@
-# Dependencies and installation
+# Dependencies Installation
 This library is dependent of LibCoap library and Protocol buffers library. It is necessary to install them before using this library. 
+
+### Prerequisites
+Please install following applications to build and install coappbrpc.
+```bash
+sudo apt-get install cmake build-essential dh-autoreconf python python-pip
+```
 
 ## LibCoAP library
 Libcoap library is used to handle CoAP protocol in application layer in support with UDP in transport layer. More about Libcoap can be learnt from [libcoap.net](www.libcoap.net) and github repo of [libcoap](https://github.com/obgm/libcoap).
