@@ -102,5 +102,29 @@ UDP transport is connectionless and is better than TCP if the application using 
 * If the sizes of arguments or results exceeds 8K bytes.
 
 ## CoAP used as UDP protocol
+### Features of CoAP Protocol
+Some of the important features of CoAP protocol are as follows:
+* Open IETF Standard (RFC 7252)
+* Compact 4-byte Header
+* UDP SMS Support
+* DTLS security ( confidentiality, integrity, and availability(CIA)under UDP --- SSL) (RFC 6347)
+* Asynchronous message exchanges
+* Build-in Discovery
+* Group Communication using COAP (RFC-7390) Multicasting
+* Constrained RESTful Environments CoRE (RFC 6690)
+* Application layer protocol for constrained embedded devices
+* Low power wireless sensor networks with lossy network, needed to control remotely through internet
+* Identifies devices using universal resource identifier(URI)
+* Devices can be manipulated by HTTP style methods GET, PUT, POST, DELETE
+
+### Messaging Model of COAP
+*** Confirmable CON ***: For each request to server, ACK with same request Id is sent back from server.
+*** Non-confirmable NON ***: This can be used for request for which ACK is not required, may reply with RST when cannot process request and Message id is present for duplicate identification
+
+### Message Format
+Header is of 4-byte, encoded in binary format. Header is followed by variable length token value(0-8 bytes long).Token value followed by TLV format options and then there is payload.
+
+
+
 
 
