@@ -1,4 +1,4 @@
-# Installation of CoAPPbrpc library
+# Installation of CoAP-PB-RPC library
 Please follow following steps to install library in your system.
 
 ```bash
