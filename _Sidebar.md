@@ -13,10 +13,10 @@
 
 
 - [Architecture](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/)
-	- [Data flow diagram of RPC System](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/_edit#data-flow-diagram-of-rpc-system)
-	- [Architecture of CoAP-PB-RPC library](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/_edit#architecture-of-coap-pb-rpc-library)
-	- [Class Diagram](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/_edit#activity-diagrams)
-	- [Activity Diagrams](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/_edit#activity-diagrams)
+	- [Data flow diagram of RPC System](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/#data-flow-diagram-of-rpc-system)
+	- [Architecture of CoAP-PB-RPC library](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/#architecture-of-coap-pb-rpc-library)
+	- [Class Diagram](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/#activity-diagrams)
+	- [Activity Diagrams](https://github.com/sajanshakya129/coappbrpc/wiki/Architecture/#activity-diagrams)
 	- [RPC Data Pattern Schema](https://github.com/sajanshakya129/coappbrpc/wiki/RPC-Data-Pattern-Schema)
 		- [protocol buffers chosen as IDL](https://github.com/sajanshakya129/coappbrpc/wiki/RPC-Data-Pattern-Schema#why-protocol-buffers-chosen-as-interface-definition-language-idl)
 		- [Message Exchange Schema Definitions](https://github.com/sajanshakya129/coappbrpc/wiki/RPC-Data-Pattern-Schema#message-exchange-schema-definitions)
