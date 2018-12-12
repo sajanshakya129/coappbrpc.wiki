@@ -23,3 +23,6 @@
 
 ## Activity Diagrams
 ![Client Request Activity Diagram](http://i64.tinypic.com/auavxw.jpg)
+![Server Initiation and Service Registration](http://i68.tinypic.com/2hhk30n.jpg)
+![Server Handling Request](http://i63.tinypic.com/2hea4qq.jpg)
+![Client Response Handling](http://i66.tinypic.com/14klj7p.jpg)
